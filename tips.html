@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Tips | Archipelago Escape</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Archipelago Escape</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="tips.html" class="active">Travel Tips</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Plan Your Trip Hero Image -->
+    <header class="hero plan-hero">
+        <div class="hero-content">
+            <h1>Plan Your Trip</h1>
+            <p>Essential info to make your journey smooth.</p>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2 class="page-title">Travel Essentials & Contact</h2>
+
+        <!-- Image Gallery Section -->
+        <div class="tips-gallery">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj3LNNu7KHTgJ2txfxaiBknKMA5HYxnMwPew&s" alt="El Nido">
+            <img src="https://www.elnidoparadise.com/wp-content/uploads/pass-island.jpg" alt="Coron">
+            <img src="https://undergroundriver.puertoprincesa.ph/wp-content/uploads/2025/12/558474052_804976885625154_3380762223189325356_n.jpg" alt="Puerto Princesa">
+        </div>
+
+        <div class="tips-layout">
+            <div class="tips-box">
+                <h3>Quick Tips</h3>
+                <ul>
+                    <li><strong>Best Time:</strong> Nov-Apr (Dry Season)</li>
+                    <li><strong>Language:</strong> Filipino & English</li>
+                    <li><strong>Currency:</strong> Philippine Peso (PHP)</li>
+                    <li><strong>Getting Around:</strong> Motorbikes, Tricycles</li>
+                    <li><strong>Eco-Tip:</strong> Use reef-safe sunscreen</li>
+                </ul>
+            </div>
+
+            <div class="contact-box">
+                <h3>Ask a Question</h3>
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Palawan Tourism Project</p>
+    </footer>
+    
+    <script>
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

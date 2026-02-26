@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Archipelago Escape</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Archipelago Escape</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html" class="active">Destinations</a></li>
+            <li><a href="tips.html">Travel Tips</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <section class="container">
+        <h2 class="page-title">Top Destinations</h2>
+        
+        <!-- CSS Grid Container -->
+        <div class="card-grid">
+            
+            <!-- Card 1: El Nido -->
+            <div class="card">
+                <a href="https://www.viator.com/tours/Palawan/El-Nido-Island-Hopping-Lagoons-and-Beaches-Including-Lunch/d25945-36946P3" target="_blank">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj3LNNu7KHTgJ2txfxaiBknKMA5HYxnMwPew&s" alt="El Nido">
+                </a>
+                <div class="card-content">
+                    <h3>El Nido</h3>
+                    <p>Known for its white-sand beaches, coral reefs, and private coconut grove resorts.</p>
+                    <h4>Top Activities:</h4>
+                    <ul>
+                        <li>Island Hopping Tours</li>
+                        <li>Kayaking in Lagoons</li>
+                        <li>Snorkeling</li>
+                    </ul>
+                    <a href="https://www.viator.com/tours/Palawan/El-Nido-Island-Hopping-Lagoons-and-Beaches-Including-Lunch/d25945-36946P3" target="_blank" class="btn">Book Now</a>
+                </div>
+            </div>
+
+            <!-- Card 2: Coron -->
+            <div class="card">
+                <a href="https://www.elnidoparadise.com/booking/coron-tours/reefs-wrecks-adventure-tour/" target="_blank">
+                    <img src="https://www.elnidoparadise.com/wp-content/uploads/pass-island.jpg" alt="Coron">
+                </a>
+                <div class="card-content">
+                    <h3>Coron</h3>
+                    <p>Famous worldwide for its WWII shipwrecks and crystal clear lakes.</p>
+                    <h4>Top Activities:</h4>
+                    <ul>
+                        <li>Shipwreck Diving</li>
+                        <li>Twin Lagoon</li>
+                        <li>Kayangan Lake</li>
+                    </ul>
+                    <a href="https://www.elnidoparadise.com/booking/coron-tours/reefs-wrecks-adventure-tour/" target="_blank" class="btn">Book Now</a>
+                </div>
+            </div>
+
+            <!-- Card 3: Puerto Princesa -->
+            <div class="card">
+                <a href="https://www.viator.com/Puerto-Princesa-attractions/Puerto-Princesa-Subterranean-River-National-Park/d25948-a15949" target="_blank">
+                    <img src="https://undergroundriver.puertoprincesa.ph/wp-content/uploads/2025/12/558474052_804976885625154_3380762223189325356_n.jpg" alt="Puerto Princesa">
+                </a>
+                <div class="card-content">
+                    <h3>Puerto Princesa</h3>
+                    <p>The capital city known for its sprawling underground river and eco-tourism.</p>
+                    <h4>Top Activities:</h4>
+                    <ul>
+                        <li>Underground River</li>
+                        <li>Firefly Watching</li>
+                        <li>Honda Bay</li>
+                    </ul>
+                    <a href="https://www.viator.com/Puerto-Princesa-attractions/Puerto-Princesa-Subterranean-River-National-Park/d25948-a15949" target="_blank" class="btn">Book Now</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Palawan Tourism Project</p>
+    </footer>
+    
+    <script>
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

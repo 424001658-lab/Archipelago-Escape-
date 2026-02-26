@@ -1,0 +1,405 @@
+/* =====================
+   CSS VARIABLES
+   ===================== */
+:root {
+    --primary-color: #005f73;
+    --secondary-color: #0a9396;
+    --accent-color: #ee9b00;
+    --text-color: #333;
+    --bg-color: #f0f4f8;
+    --white: #ffffff;
+}
+
+/* =====================
+   BASE STYLES (Reset)
+   ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* =====================
+   BUTTONS
+   ===================== */
+.btn {
+    display: inline-block;
+    background: var(--accent-color);
+    color: var(--white);
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    width: 100%;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #ca8200;
+}
+
+/* =====================
+   NAVIGATION BAR
+   ===================== */
+.navbar {
+    background: var(--primary-color);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--white);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent-color);
+}
+
+/* Mobile Menu Toggle (Hamburger) */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.bar {
+    height: 3px;
+    width: 25px;
+    background-color: white;
+    margin: 3px 0;
+    border-radius: 3px;
+}
+
+/* =====================
+   HERO SECTION
+   ===================== */
+.hero {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    padding: 0 20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.home-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+    url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj3LNNu7KHTgJ2txfxaiBknKMA5HYxnMwPew&s');
+}
+
+.plan-hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj3LNNu7KHTgJ2txfxaiBknKMA5HYxnMwPew&s');
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.hero p {
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+}
+
+/* =====================
+   INTRO SECTION
+   ===================== */
+.intro-section {
+    text-align: center;
+    margin: 50px auto;
+    max-width: 800px;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.page-title {
+    text-align: center;
+    margin: 40px 0;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+}
+
+/* =====================
+   TIPS GALLERY
+   ===================== */
+.tips-gallery {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tips-gallery img {
+    width: 100%;
+    max-width: 350px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* =====================
+   DESTINATIONS GRID
+   ===================== */
+.card-grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 1fr; /* Mobile default: 1 column */
+}
+
+.card {
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.card-content p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.card-content h4 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: var(--secondary-color);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+.card-content ul {
+    padding-left: 20px;
+    font-size: 0.95rem;
+}
+
+/* =====================
+   TIPS LAYOUT
+   ===================== */
+.tips-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+.tips-box,
+.contact-box {
+    flex: 1;
+    min-width: 300px;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.tips-box ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.tips-box li {
+    margin-bottom: 10px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+footer {
+    background: #333;
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* =====================
+   MEDIA QUERIES
+   ===================== */
+
+/* =====================
+   MOBILE DEVICES (< 600px)
+   Cards stack vertically in single column
+   ===================== */
+@media (max-width: 600px) {
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .tips-gallery img {
+        max-width: 100%;
+    }
+
+    .card img {
+        height: 200px;
+    }
+
+    .page-title {
+        font-size: 2rem;
+    }
+}
+
+/* =====================
+   TABLET DEVICES (600px - 900px)
+   Cards arrange in 2-1 layout (two on top, one below)
+   ===================== */
+@media (min-width: 600px) and (max-width: 900px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* First card spans 2 columns - creates 2-1 layout */
+    .card-grid .card:first-child {
+        grid-column: span 2;
+    }
+
+    .card-grid .card:first-child img {
+        height: 300px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1.25rem;
+    }
+}
+
+/* =====================
+   DESKTOP DEVICES (> 900px)
+   Cards arrange in 3 equal columns
+   ===================== */
+@media (min-width: 901px) {
+    .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .card-grid .card:first-child {
+        grid-column: span 1;
+    }
+
+    .card-grid .card:first-child img {
+        height: 250px;
+    }
+
+    .btn {
+        width: auto;
+    }
+}
